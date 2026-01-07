@@ -1,8 +1,11 @@
 import './App.css'
+import { Game } from './components/Game'
 
 function App() {
   return (
-    <div>Hello world</div>
+    <div className='main'>
+      <Game />
+    </div>
   )
 }
 

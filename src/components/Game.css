@@ -1,0 +1,21 @@
+.loading-screen {
+    grid-area: 2 / 1 / -1 / -1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.header {
+    grid-area: 1 / 1 / 2 / -1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.board {
+    grid-area: 2 / 1 / -1 / -1;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+}

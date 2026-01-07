@@ -1,0 +1,12 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-color: ivory;
+    border-radius: 16px;
+}
+
+.card:hover {
+    background-color: lightgrey;
+}
